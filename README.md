@@ -6,6 +6,9 @@
 [![Zig](https://img.shields.io/badge/Zig-0.17-f7a41d)](https://ziglang.org/)
 [![Zigmod](https://img.shields.io/badge/Zigmod-latest-f7a41d)](https://github.com/nektro/zigmod)
 
+> [!NOTE]
+> Moved to https://git.nektro.net/lib/zig/unicode-ucd/
+
 Zig bindings for the Unicode Character Database
 
 Last updated as of Unicode 18.0.0
